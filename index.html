@@ -144,8 +144,8 @@ body.deck{overflow:hidden;height:100vh;height:100dvh}
 body.deck #prog{display:block}
 body.deck .top{position:fixed;left:0;right:0;top:0}
 body.deck main{position:fixed;left:0;right:0;bottom:0;top:var(--tb,57px);padding:0;overflow:hidden}
-body.deck .wrap{position:absolute;left:50%;top:50%;width:1280px;max-width:none;margin:0;transform:translate(-50%,-50%) scale(var(--k,1));visibility:hidden}
-body.deck .wrap.cur{visibility:visible}
+body.deck .wrap{position:absolute;left:50%;top:50%;width:1280px;max-width:none;margin:0;transform:translate(-50%,-50%) scale(var(--k,1));display:none}
+body.deck .wrap.cur{display:block}
 body.deck .slide{max-width:none;min-height:720px;box-shadow:0 12px 40px rgba(15,25,40,.16)}
 body.deck details.notes{display:none}
 body.deck .bar i,body.deck .stk>div,body.deck .seg>div{transform-origin:left center}
@@ -199,7 +199,6 @@ body.fs .slide{border-radius:0;box-shadow:none}
       <div style="display:flex;font-size:14px;margin-top:8px"><div style="width:30.8%"><b style="color:var(--ink)">Thường xuyên</b><br><span style="color:var(--muted)">4 người · 30,8%</span></div><div style="width:44%"><b style="color:var(--ink)">Thỉnh thoảng</b><br><span style="color:var(--muted)">7 người · 53,8%</span></div><div style="width:25.2%;text-align:right"><b style="color:var(--ink)">Hiếm khi</b><br><span style="color:var(--muted)">2 người · 15,4%</span></div></div>
     </div>
   </div>
-  <p class="src">Nguồn: Khảo sát Learning Journey, câu hỏi chọn một, 13 phản hồi. Câu hỏi hỏi lại sau khóa học; kết quả không đại diện cho cả 20 học viên.</p>
 </section></div>
 
 <div class="wrap" id="s3"><section class="slide s1">
@@ -250,7 +249,7 @@ body.fs .slide{border-radius:0;box-shadow:none}
 
 <div class="wrap" id="s5"><section class="slide s2">
   <div class="hd"><span class="chip">05</span><span class="sec">Kết quả học tập</span><span class="tp">Tham gia và nộp bài</span><i class="lg" aria-hidden="true"></i></div>
-  <h2>Gần như cả lớp theo đủ khóa: chỉ 1 lượt vắng, 2 bài chưa nộp</h2>
+  <h2>Gần như cả lớp theo đủ khóa</h2>
   <div class="kpis">
     <div><div class="big">20</div><div class="k">học viên</div></div>
     <div><div class="big">5/6</div><div class="k">buổi đã hoàn thành</div></div>
@@ -266,7 +265,6 @@ body.fs .slide{border-radius:0;box-shadow:none}
     </div></div>
     <p style="font-style:italic;color:var(--ink)">Tỷ lệ tham gia cho thấy mức cam kết với khóa học, không phản ánh mức độ thành thạo AI.</p>
   </div>
-  <p class="src">Nguồn: bảng điểm danh 5 buổi và bảng theo dõi BTVN (BTVN 5 được miễn cho cả lớp, nên tính 4 bài).</p>
 </section></div>
 
 <div class="wrap" id="s6"><section class="slide s2">
@@ -287,7 +285,6 @@ body.fs .slide{border-radius:0;box-shadow:none}
         <p style="margin-top:14px;color:var(--ink)"><b>TB chung 8,74/10</b> trên 78 bài đã nộp</p></div>
     </div>
   </div>
-  <p class="src">Nguồn: bảng theo dõi BTVN. Tỷ lệ tính trên số bài đã nộp của từng bài. Mỗi bài có nội dung và tiêu chí chấm riêng.</p>
 </section></div>
 
 <div class="wrap" id="s7"><section class="slide s2">
@@ -297,7 +294,6 @@ body.fs .slide{border-radius:0;box-shadow:none}
     <div class="dots" id="dots" style="max-width:980px"></div>
     <div class="panel"><b style="color:var(--ink)">Cách đọc:</b> mỗi chấm là một người trả lời khảo sát. Đây là học viên tự báo cáo; khảo sát chưa đo tần suất hay hiệu quả.</div>
   </div>
-  <p class="src">Nguồn: Khảo sát Learning Journey, câu hỏi “Hiện tại bạn đang sử dụng AI cho Testing ở mức độ nào?”, chọn một, 13 phản hồi.</p>
 </section></div>
 
 <div class="wrap" id="s8"><section class="slide s2">
@@ -312,7 +308,6 @@ body.fs .slide{border-radius:0;box-shadow:none}
       <p class="ks" style="margin-top:16px">Hai câu hỏi khác nhau, không gộp thành một tỷ lệ.</p>
     </div>
   </div>
-  <p class="src">Nguồn: Khảo sát Learning Journey, câu hỏi “Bạn đã áp dụng AI vào những công việc thực tế nào?”, nhiều lựa chọn, 13 phản hồi; tổng số lựa chọn lớn hơn 13.</p>
 </section></div>
 
 <div class="wrap" id="s9"><section class="slide s2">
@@ -325,7 +320,6 @@ body.fs .slide{border-radius:0;box-shadow:none}
       <div id="dif" style="border-left:3px solid var(--pink);padding-left:12px"></div></div>
   </div>
   <p style="color:var(--ink)">Mức tự tin sau khóa học: <b>3,46/5</b> · 6/13 người chọn mức 4–5</p>
-  <p class="src">Nguồn: Khảo sát Learning Journey, 13 phản hồi. Học viên tự đánh giá, chưa phải phép đo hiệu suất độc lập.</p>
 </section></div>
 
 <div class="wrap" id="s10"><section class="slide s3">
@@ -442,7 +436,7 @@ const fit = () => {
   const fs = !!document.fullscreenElement, tb = fs ? 0 : topBar.offsetHeight, pad = fs ? 0 : 24;
   document.body.style.setProperty('--tb', tb + 'px');
   const W = innerWidth - 2 * pad, H = innerHeight - tb - 2 * pad;
-  wraps.forEach(w => w.style.setProperty('--k', Math.min(W / 1280, H / Math.max(720, w.querySelector('.slide').offsetHeight))));
+  wraps.filter(w => w.classList.contains('cur')).forEach(w => w.style.setProperty('--k', Math.min(W / 1280, H / Math.max(720, w.querySelector('.slide').offsetHeight))));
 };
 
 // hiệu ứng
@@ -455,24 +449,26 @@ const countUp = (el, delay) => {
   if (!m) return;
   const dec = m[2] ? m[2].length : 0, target = parseFloat(m[1] + '.' + (m[2] || '0')), rest = m[3];
   const fmt = v => v.toFixed(dec).replace('.', ',') + rest;
-  const t0 = performance.now() + delay, dur = 900;
+  const t0 = performance.now() + delay, dur = 700;
   el.textContent = fmt(0);
   const step = now => {
     const p = Math.min(1, Math.max(0, (now - t0) / dur));
     if (p < 1) { el.textContent = fmt(target * (1 - Math.pow(1 - p, 3))); requestAnimationFrame(step); } else el.textContent = txt;
   };
   requestAnimationFrame(step);
+  setTimeout(() => { el.textContent = txt; }, delay + dur + 150);
 };
 const reveal = (w, d0 = 0) => {
   if (reduce.matches) return;
   const s = w.querySelector('.slide');
-  const items = [...s.children].flatMap(c => c.classList.contains('body') ? [...c.children] : [c]);
-  items.forEach((el, n) => anim(el, [{opacity: 0, transform: 'translateY(18px)'}, {opacity: 1, transform: 'none'}], {delay: d0 + 80 + n * 90}));
-  const base = d0 + 260 + items.length * 70;
-  s.querySelectorAll('.bar i, .stk > div, .seg > div').forEach((el, n) => anim(el, [{transform: 'scaleX(0)'}, {transform: 'none'}], {duration: 800, delay: base + n * 60}));
-  s.querySelectorAll('.col > div').forEach((el, n) => anim(el, [{transform: 'scaleY(0)'}, {transform: 'none'}], {duration: 700, delay: base + n * 45}));
-  s.querySelectorAll('.dot, .node').forEach((el, n) => anim(el, [{opacity: 0, transform: 'scale(0)'}, {opacity: 1, transform: 'none'}], {duration: 450, delay: base + n * 55, easing: 'cubic-bezier(.3,1.5,.5,1)'}));
-  s.querySelectorAll('.big').forEach(el => countUp(el, base - 150));
+  // chữ hiện ngay cùng slide; chỉ biểu đồ có hiệu ứng
+  const base = d0 + 200;
+  clearTimeout(w._wd);
+  w._wd = setTimeout(() => w.getAnimations({subtree: true}).forEach(a => a.finish()), d0 + 1600);
+  s.querySelectorAll('.bar i, .stk > div, .seg > div').forEach((el, n) => anim(el, [{transform: 'scaleX(0)'}, {transform: 'none'}], {duration: 650, delay: base + n * 40}));
+  s.querySelectorAll('.col > div').forEach((el, n) => anim(el, [{transform: 'scaleY(0)'}, {transform: 'none'}], {duration: 600, delay: base + n * 30}));
+  s.querySelectorAll('.dot, .node').forEach((el, n) => anim(el, [{opacity: 0, transform: 'scale(0)'}, {opacity: 1, transform: 'none'}], {duration: 380, delay: base + n * 35, easing: 'cubic-bezier(.3,1.5,.5,1)'}));
+  s.querySelectorAll('.big').forEach(el => countUp(el, base - 120));
 };
 
 const show = (i, animate) => {
@@ -490,10 +486,12 @@ const show = (i, animate) => {
   old.style.zIndex = 1;
   if (animate && !reduce.matches) {
     old.getAnimations({subtree: true}).forEach(a => a.cancel());
-    old.querySelector('.slide').animate([{opacity: 1, transform: 'none'}, {opacity: 0, transform: `translateX(${-90 * dir}px) scale(.96)`}], {duration: 360, easing: 'ease-in', fill: 'forwards'})
-      .onfinish = e => { e.target.cancel(); if (wraps[cur] !== old) { old.classList.remove('cur'); old.style.zIndex = ''; } };
-    anim(nw.querySelector('.slide'), [{opacity: 0, transform: `translateX(${90 * dir}px) scale(.96)`}, {opacity: 1, transform: 'none'}], {duration: 560, delay: 120});
-    reveal(nw, 220);
+    const drop = () => { clearTimeout(old._t); old.getAnimations().forEach(a => a.cancel()); old.querySelector('.slide').getAnimations().forEach(a => a.cancel()); if (wraps[cur] !== old) { old.classList.remove('cur'); old.style.zIndex = ''; } };
+    old.querySelector('.slide').animate([{opacity: 1, transform: 'none'}, {opacity: 0, transform: `translateX(${-90 * dir}px) scale(.96)`}], {duration: 300, easing: 'ease-in', fill: 'forwards'}).onfinish = drop;
+    clearTimeout(old._t); old._t = setTimeout(drop, 420);
+    const enter = anim(nw.querySelector('.slide'), [{opacity: 0, transform: `translateX(${90 * dir}px) scale(.96)`}, {opacity: 1, transform: 'none'}], {duration: 460, delay: 80});
+    clearTimeout(nw._t); nw._t = setTimeout(() => enter.finish(), 640);
+    reveal(nw, 140);
   } else { old.classList.remove('cur'); old.style.zIndex = ''; }
 };
 const go = i => show(i, true);
