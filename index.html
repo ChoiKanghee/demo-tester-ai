@@ -164,7 +164,9 @@ body.fs .slide{border-radius:0;box-shadow:none}
 .srow p{font-size:18px;color:var(--ink)}
 .srow .num{font-size:22px}
 .steps{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-top:8px;color:var(--muted);font-size:15px}
-.steps span{background:var(--tint);color:var(--navy);font-weight:700;border-radius:6px;padding:4px 10px}
+.steps span,.tl .tk{background:var(--tint);color:var(--navy);font-weight:700;border-radius:6px;padding:4px 10px}
+.srow .sub{display:block;font-size:15px;color:var(--muted);margin-top:6px}.srow .sub b{display:inline;font-size:inherit;color:var(--ink)}
+.tl{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:8px;font-size:15px;color:var(--muted)}.tl>span{display:inline-flex;align-items:center;gap:8px}
 @media(max-width:760px){.srow{grid-template-columns:20px minmax(0,1fr);padding:14px 16px}.srow p{grid-column:2}}
 </style>
 </head>
@@ -197,13 +199,13 @@ body.fs .slide{border-radius:0;box-shadow:none}
 
 <div class="wrap" id="s2"><section class="slide s0">
   <div class="hd"><span class="chip">02</span><span class="sec">Tóm tắt</span><span class="tp">5 nhóm chỉ số của kế hoạch</span><i class="lg" aria-hidden="true"></i></div>
-  <h2>S1 sau 5 buổi, theo 5 nhóm chỉ số của kế hoạch</h2>
+  <h2>Khóa học sau 5 buổi, theo 5 nhóm chỉ số của kế hoạch</h2>
   <div class="body sum">
     <div class="srow"><i class="sq5" style="background:#2f6bee" aria-hidden="true"></i><div><b>Tham gia</b><small>Mục tiêu: ≥ 80% mỗi buổi</small></div><p><span class="num">99%</span> lượt tham gia, <span class="num">97,5%</span> bài tập đã nộp</p></div>
     <div class="srow"><i class="sq5" style="background:#86d842" aria-hidden="true"></i><div><b>Năng lực</b><small>Mục tiêu: tăng rõ rệt sau 12 tuần</small></div><p>Điểm bài tập tăng dần qua từng buổi: <span class="num">8,25 → 9,26</span></p></div>
     <div class="srow"><i class="sq5" style="background:#2fc7d3" aria-hidden="true"></i><div><b>Áp dụng</b><small>Mục tiêu: ≥ 2–3 quy trình chuẩn hóa</small></div><p>Đã chuẩn hóa <span class="num">4</span> quy trình<span class="steps"><span>Requirement</span>→<span>Test case</span>→<span>Automation</span>→<span>Reporting</span></span></p></div>
-    <div class="srow"><i class="sq5" style="background:#e23a9a" aria-hidden="true"></i><div><b>Tác động</b><small>Mục tiêu: ghi nhận theo usecase cụ thể</small></div><p>Một số dự án đã bắt đầu chuyển đổi và có kết quả bước đầu</p></div>
-    <div class="srow"><i class="sq5" style="background:#6366f1" aria-hidden="true"></i><div><b>Lan tỏa</b><small>Mục tiêu: Show &amp; Tell, prompt library tăng đều</small></div><p>Team Tester có dấu ấn riêng: tool cá nhân hóa cho nghiệp vụ test</p></div>
+    <div class="srow"><i class="sq5" style="background:#e23a9a" aria-hidden="true"></i><div><b>Tác động</b><small>Mục tiêu: ghi nhận theo usecase cụ thể</small></div><p>Tạo <span class="num">200–300</span> test case: <span class="num">2–3 ngày → 2–3 giờ</span><span class="sub"><b>SSKF</b> đi đầu sử dụng AI · <b>Expoint</b> đã ứng dụng vào dự án thật và có kết quả</span></p></div>
+    <div class="srow"><i class="sq5" style="background:#6366f1" aria-hidden="true"></i><div><b>Lan tỏa</b><small>Mục tiêu: Show &amp; Tell, prompt library tăng đều</small></div><p><span class="num">2</span> bộ tool riêng cho nghiệp vụ test<span class="tl"><span><span class="tk">Web-test toolkit</span>S1 phát triển riêng cho team test</span><span><span class="tk">Copilot Tester Toolkit</span>dùng nội bộ team test</span></span></p></div>
   </div>
 </section></div>
 
